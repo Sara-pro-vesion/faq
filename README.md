@@ -1,16 +1,54 @@
-# React + Vite
+**FAQ Component (Beginner Friendly)**
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This small project demonstrates a beginner-friendly FAQ component built with React, Vite, and Tailwind CSS. It contains a simple FAQ UI 
 
-Currently, two official plugins are available:
+**Project:** A minimal FAQ UI using modern frontend tools and utility-first CSS.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**Tech Stack:**
+- **React**: UI library used with JSX components.
+- **Vite**: Dev server and build tool for fast development.
+- **Tailwind CSS**: Utility-first CSS for styling .
 
-## React Compiler
+**Files to look at:**
+- [src/components/FaqCard.jsx](src/components/FaqCard.jsx)
+- [src/components/ToggleBar.jsx](src/components/ToggleBar.jsx)
+- [src/App.jsx](src/App.jsx)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Getting started (basic commands):
 
-## Expanding the ESLint configuration
+```bash
+pnpm install
+pnpm dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Build for production:
+
+```bash
+pnpm build
+pnpm preview
+```
+
+How to use the components (example):
+
+1. Import the component where you want to show FAQs:
+
+```jsx
+import FaqCard from './src/components/FaqCard.jsx'
+
+function Example(){
+  return (
+    <div>
+      <FaqCard question="What is this project?" answer="A simple FAQ component for learning." />
+    </div>
+  )
+}
+```
+
+2. `FaqCard` props (common):
+- `question` (string) — the FAQ title.
+- `answer` (string or JSX) — the content shown when expanded.
+- `initialOpen` (boolean, optional) — whether the card starts open.
+
+
+
+
